@@ -14,5 +14,13 @@
     "filename": "StoryTypes.cs",
     "summary": "Reusable C# / Unity module featuring `Msg` (`StoryTypes.cs`).",
     "published_at": "2026-11-26T19:17:42"
+  },
+  {
+    "id": "002-10000bo-uimanager-c0f046",
+    "dir_name": "002-10000bo-uimanager",
+    "language": "C# / Unity",
+    "filename": "UIManager.cs",
+    "summary": "Reusable C# / Unity module featuring `UIManager` (`UIManager.cs`).",
+    "published_at": "2026-11-29T09:17:49"
   }
 ]
