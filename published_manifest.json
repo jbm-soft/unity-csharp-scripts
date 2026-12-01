@@ -22,5 +22,13 @@
     "filename": "UIManager.cs",
     "summary": "Reusable C# / Unity module featuring `UIManager` (`UIManager.cs`).",
     "published_at": "2026-11-29T09:17:49"
+  },
+  {
+    "id": "006-onecircle-orbittap-editorpathutils-4246f5",
+    "dir_name": "006-onecircle-orbittap-editorpathutils",
+    "language": "C# / Unity",
+    "filename": "EditorPathUtils.cs",
+    "summary": "Licensed under the Apache License, Version 2.0 (the \"License\");",
+    "published_at": "2026-12-01T09:17:49"
   }
 ]
