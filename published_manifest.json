@@ -30,5 +30,13 @@
     "filename": "EditorPathUtils.cs",
     "summary": "Licensed under the Apache License, Version 2.0 (the \"License\");",
     "published_at": "2026-12-01T09:17:49"
+  },
+  {
+    "id": "007-soda-pop-crush-boardmanager-90af13",
+    "dir_name": "007-soda-pop-crush-boardmanager",
+    "language": "C# / Unity",
+    "filename": "BoardManager.cs",
+    "summary": "Reusable C# / Unity module featuring `BoardManager` (`BoardManager.cs`).",
+    "published_at": "2026-12-03T09:17:58"
   }
 ]
