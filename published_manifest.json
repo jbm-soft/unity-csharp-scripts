@@ -38,5 +38,13 @@
     "filename": "BoardManager.cs",
     "summary": "Reusable C# / Unity module featuring `BoardManager` (`BoardManager.cs`).",
     "published_at": "2026-12-03T09:17:58"
+  },
+  {
+    "id": "1004-kdh-dm-gamemanager-163793",
+    "dir_name": "1004-kdh-dm-gamemanager",
+    "language": "C# / Unity",
+    "filename": "GameManager.cs",
+    "summary": "Reusable C# / Unity module featuring `GameManager` (`GameManager.cs`).",
+    "published_at": "2026-12-04T19:18:02"
   }
 ]
