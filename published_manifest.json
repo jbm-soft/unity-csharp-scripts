@@ -46,5 +46,13 @@
     "filename": "GameManager.cs",
     "summary": "Reusable C# / Unity module featuring `GameManager` (`GameManager.cs`).",
     "published_at": "2026-12-04T19:18:02"
+  },
+  {
+    "id": "008-mood-traker-mtt-manager-765c05",
+    "dir_name": "008-mood-traker-mtt-manager",
+    "language": "C# / Unity",
+    "filename": "MTT_Manager.cs",
+    "summary": "Reusable C# / Unity module featuring `MTT_Manager` (`MTT_Manager.cs`).",
+    "published_at": "2026-12-07T09:17:46"
   }
 ]

@@ -3,7 +3,7 @@
 Reusable Unity & C# game mechanics, controllers, and helper scripts.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **6**
+> 📦 Published Modules: **7**
 
 ---
 
@@ -17,6 +17,7 @@ Reusable Unity & C# game mechanics, controllers, and helper scripts.
 | [EditorPathUtils.cs](modules/006-onecircle-orbittap-editorpathutils) | `C# / Unity` | Licensed under the Apache License, Version 2.0 (the "License"); |
 | [BoardManager.cs](modules/007-soda-pop-crush-boardmanager) | `C# / Unity` | Reusable C# / Unity module featuring `BoardManager` (`BoardManager.cs`). |
 | [GameManager.cs](modules/1004-kdh-dm-gamemanager) | `C# / Unity` | Reusable C# / Unity module featuring `GameManager` (`GameManager.cs`). |
+| [MTT_Manager.cs](modules/008-mood-traker-mtt-manager) | `C# / Unity` | Reusable C# / Unity module featuring `MTT_Manager` (`MTT_Manager.cs`). |
 
 ---
 
