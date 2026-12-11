@@ -54,5 +54,13 @@
     "filename": "MTT_Manager.cs",
     "summary": "Reusable C# / Unity module featuring `MTT_Manager` (`MTT_Manager.cs`).",
     "published_at": "2026-12-07T09:17:46"
+  },
+  {
+    "id": "catgatebreakers-lobbycontroller-583d6c",
+    "dir_name": "catgatebreakers-lobbycontroller",
+    "language": "C# / Unity",
+    "filename": "LobbyController.cs",
+    "summary": "Reusable C# / Unity module featuring `LobbyController` (`LobbyController.cs`).",
+    "published_at": "2026-12-11T09:17:44"
   }
 ]
