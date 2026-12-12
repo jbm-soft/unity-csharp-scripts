@@ -62,5 +62,13 @@
     "filename": "LobbyController.cs",
     "summary": "Reusable C# / Unity module featuring `LobbyController` (`LobbyController.cs`).",
     "published_at": "2026-12-11T09:17:44"
+  },
+  {
+    "id": "catgatebreakers-vfxmanager-8ce350",
+    "dir_name": "catgatebreakers-vfxmanager",
+    "language": "C# / Unity",
+    "filename": "VfxManager.cs",
+    "summary": "Lightweight visual effects spawner for hit sparks, cartoon explosion shockwave rings,",
+    "published_at": "2026-12-12T09:17:12"
   }
 ]
