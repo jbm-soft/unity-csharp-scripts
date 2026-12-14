@@ -70,5 +70,13 @@
     "filename": "VfxManager.cs",
     "summary": "Lightweight visual effects spawner for hit sparks, cartoon explosion shockwave rings,",
     "published_at": "2026-12-12T09:17:12"
+  },
+  {
+    "id": "006-onecircle-orbittap-missionmanager-638796",
+    "dir_name": "006-onecircle-orbittap-missionmanager",
+    "language": "C# / Unity",
+    "filename": "MissionManager.cs",
+    "summary": "Reusable C# / Unity module featuring `MissionManager` (`MissionManager.cs`).",
+    "published_at": "2026-12-14T09:17:38"
   }
 ]
