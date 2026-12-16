@@ -78,5 +78,13 @@
     "filename": "MissionManager.cs",
     "summary": "Reusable C# / Unity module featuring `MissionManager` (`MissionManager.cs`).",
     "published_at": "2026-12-14T09:17:38"
+  },
+  {
+    "id": "005-quick-unit-converter-listitembutton-32fa05",
+    "dir_name": "005-quick-unit-converter-listitembutton",
+    "language": "C# / Unity",
+    "filename": "ListItemButton.cs",
+    "summary": "Assets/Scripts/ListItemButton.cs",
+    "published_at": "2026-12-16T19:17:14"
   }
 ]

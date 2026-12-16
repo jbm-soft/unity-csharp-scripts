@@ -3,7 +3,7 @@
 Reusable Unity & C# game mechanics, controllers, and helper scripts.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **10**
+> 📦 Published Modules: **11**
 
 ---
 
@@ -21,6 +21,7 @@ Reusable Unity & C# game mechanics, controllers, and helper scripts.
 | [LobbyController.cs](modules/catgatebreakers-lobbycontroller) | `C# / Unity` | Reusable C# / Unity module featuring `LobbyController` (`LobbyController.cs`). |
 | [VfxManager.cs](modules/catgatebreakers-vfxmanager) | `C# / Unity` | Lightweight visual effects spawner for hit sparks, cartoon explosion shockwave rings, |
 | [MissionManager.cs](modules/006-onecircle-orbittap-missionmanager) | `C# / Unity` | Reusable C# / Unity module featuring `MissionManager` (`MissionManager.cs`). |
+| [ListItemButton.cs](modules/005-quick-unit-converter-listitembutton) | `C# / Unity` | Assets/Scripts/ListItemButton.cs |
 
 ---
 
