@@ -86,5 +86,13 @@
     "filename": "ListItemButton.cs",
     "summary": "Assets/Scripts/ListItemButton.cs",
     "published_at": "2026-12-16T19:17:14"
+  },
+  {
+    "id": "1004-watermelongame-fruitgamesetupwindow-a76d4e",
+    "dir_name": "1004-watermelongame-fruitgamesetupwindow",
+    "language": "C# / Unity",
+    "filename": "FruitGameSetupWindow.cs",
+    "summary": "Unity 6 / 2021.3+ 호환. 2·3·4 파트 자동 생성 에디터 도구.",
+    "published_at": "2026-12-17T19:17:14"
   }
 ]
