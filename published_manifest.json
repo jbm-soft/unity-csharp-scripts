@@ -94,5 +94,13 @@
     "filename": "FruitGameSetupWindow.cs",
     "summary": "Unity 6 / 2021.3+ 호환. 2·3·4 파트 자동 생성 에디터 도구.",
     "published_at": "2026-12-17T19:17:14"
+  },
+  {
+    "id": "008-mood-traker-mtt-chart-55f64f",
+    "dir_name": "008-mood-traker-mtt-chart",
+    "language": "C# / Unity",
+    "filename": "MTT_Chart.cs",
+    "summary": "Reusable C# / Unity module featuring `MTT_Chart` (`MTT_Chart.cs`).",
+    "published_at": "2026-12-19T09:17:13"
   }
 ]
