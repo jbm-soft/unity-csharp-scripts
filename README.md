@@ -3,7 +3,7 @@
 Reusable Unity & C# game mechanics, controllers, and helper scripts.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **13**
+> 📦 Published Modules: **14**
 
 ---
 
@@ -24,6 +24,7 @@ Reusable Unity & C# game mechanics, controllers, and helper scripts.
 | [ListItemButton.cs](modules/005-quick-unit-converter-listitembutton) | `C# / Unity` | Assets/Scripts/ListItemButton.cs |
 | [FruitGameSetupWindow.cs](modules/1004-watermelongame-fruitgamesetupwindow) | `C# / Unity` | Unity 6 / 2021.3+ 호환. 2·3·4 파트 자동 생성 에디터 도구. |
 | [MTT_Chart.cs](modules/008-mood-traker-mtt-chart) | `C# / Unity` | Reusable C# / Unity module featuring `MTT_Chart` (`MTT_Chart.cs`). |
+| [AdsManager.cs](modules/006-onecircle-orbittap-adsmanager) | `C# / Unity` | Assets/Scripts/Ads/AdsManager.cs |
 
 ---
 

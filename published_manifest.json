@@ -102,5 +102,13 @@
     "filename": "MTT_Chart.cs",
     "summary": "Reusable C# / Unity module featuring `MTT_Chart` (`MTT_Chart.cs`).",
     "published_at": "2026-12-19T09:17:13"
+  },
+  {
+    "id": "006-onecircle-orbittap-adsmanager-f3d157",
+    "dir_name": "006-onecircle-orbittap-adsmanager",
+    "language": "C# / Unity",
+    "filename": "AdsManager.cs",
+    "summary": "Assets/Scripts/Ads/AdsManager.cs",
+    "published_at": "2026-12-22T09:17:57"
   }
 ]
