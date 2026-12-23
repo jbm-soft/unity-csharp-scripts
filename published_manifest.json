@@ -110,5 +110,13 @@
     "filename": "AdsManager.cs",
     "summary": "Assets/Scripts/Ads/AdsManager.cs",
     "published_at": "2026-12-22T09:17:57"
+  },
+  {
+    "id": "003-quick-qr-generater-admanager-a77936",
+    "dir_name": "003-quick-qr-generater-admanager",
+    "language": "C# / Unity",
+    "filename": "AdManager.cs",
+    "summary": "Reusable C# / Unity module featuring `AdManager` (`AdManager.cs`).",
+    "published_at": "2026-12-23T09:17:57"
   }
 ]
