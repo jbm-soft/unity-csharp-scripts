@@ -118,5 +118,13 @@
     "filename": "AdManager.cs",
     "summary": "Reusable C# / Unity module featuring `AdManager` (`AdManager.cs`).",
     "published_at": "2026-12-23T09:17:57"
+  },
+  {
+    "id": "1004-kdh-dm-kdhprettygenerator-b95821",
+    "dir_name": "1004-kdh-dm-kdhprettygenerator",
+    "language": "C# / Unity",
+    "filename": "KDHPrettyGenerator.cs",
+    "summary": "if UNITY_EDITOR",
+    "published_at": "2026-12-26T09:18:10"
   }
 ]
