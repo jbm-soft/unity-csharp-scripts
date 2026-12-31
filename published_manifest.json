@@ -134,5 +134,13 @@
     "filename": "GradleProcessor.cs",
     "summary": "Reusable C# / Unity module featuring `GradleProcessor` (`GradleProcessor.cs`).",
     "published_at": "2026-12-29T09:17:31"
+  },
+  {
+    "id": "007-soda-pop-crush-admanager-c0680d",
+    "dir_name": "007-soda-pop-crush-admanager",
+    "language": "C# / Unity",
+    "filename": "AdManager.cs",
+    "summary": "if UNITY_ANDROID",
+    "published_at": "2026-12-31T09:17:19"
   }
 ]
