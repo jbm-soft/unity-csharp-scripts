@@ -142,5 +142,13 @@
     "filename": "AdManager.cs",
     "summary": "if UNITY_ANDROID",
     "published_at": "2026-12-31T09:17:19"
+  },
+  {
+    "id": "006-onecircle-orbittap-vfxtext-dab8d8",
+    "dir_name": "006-onecircle-orbittap-vfxtext",
+    "language": "C# / Unity",
+    "filename": "VfxText.cs",
+    "summary": "Reusable C# / Unity module featuring `VfxText` (`VfxText.cs`).",
+    "published_at": "2027-01-01T19:17:54"
   }
 ]
